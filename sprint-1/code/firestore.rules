@@ -1,0 +1,46 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() { return request.auth != null; }
+    function myRole() {
+      return get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role;
+    }
+
+    // users/{uid}: { email, role, createdAt }
+    match /users/{userId} {
+      // You can read your own profile; an Admin can read everyone's.
+      allow read: if signedIn() && (request.auth.uid == userId || myRole() == 'Admin');
+
+      // Sign Up can only create your own profile, and only as a Team Member.
+      allow create: if signedIn()
+        && request.auth.uid == userId
+        && request.resource.data.keys().hasOnly(['email', 'role', 'createdAt'])
+        && request.resource.data.role == 'Team Member'
+        && request.resource.data.email == request.auth.token.email
+        && request.resource.data.createdAt == request.time;
+
+      // Nobody can change their own role from the app. Roles are changed in the
+      // Firebase console (Sprint 1) or by an Admin feature (future sprint).
+      allow update, delete: if false;
+    }
+
+    // Lock Account data. Only the signIn Cloud Function (server) can touch it.
+    match /signInAttempts/{id} {
+      allow read, write: if false;
+    }
+
+    // Fingerprint sign-in (passkeys). Only the Cloud Functions (server) can touch these.
+    match /passkeys/{id} {
+      allow read, write: if false;
+    }
+    match /passkeyChallenges/{id} {
+      allow read, write: if false;
+    }
+
+    // Remember Me. Only the setRememberMe / getRememberedEmail Cloud Functions touch it.
+    match /rememberedDevices/{id} {
+      allow read, write: if false;
+    }
+  }
+}

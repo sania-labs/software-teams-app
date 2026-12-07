@@ -56,6 +56,7 @@ npx expo start      # then press w: the app opens at http://localhost:8081
 
 | Folder | Contents |
 | --- | --- |
+| [code](code/) | Sprint 1 app source code: React Native + Expo app and Firebase Cloud Functions (see code/README.md to run it) |
 | [presentation](presentation/) | Sprint 1 slide deck (.pptx) |
 | [diagrams/png](diagrams/png/) | Every design diagram as an image |
 | [diagrams/drawio](diagrams/drawio/) | Editable draw.io source for each diagram |
