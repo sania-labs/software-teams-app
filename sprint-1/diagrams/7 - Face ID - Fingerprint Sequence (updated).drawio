@@ -1,0 +1,231 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/26.2.15 Chrome/134.0.6998.205 Electron/35.2.1 Safari/537.36" version="26.2.15">
+  <diagram id="faceid" name="Sign In with Face ID / Fingerprint Sequence">
+    <mxGraphModel dx="2727" dy="1375" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1780" pageHeight="1350" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="faceid1" value="Sign In with Face ID / Fingerprint Sequence Diagram" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#DDF5F3;strokeColor=#0E8C83;strokeWidth=2;fontSize=24;fontStyle=1;fontColor=#0E8C83;align=left;spacingLeft=20;" parent="1" vertex="1">
+          <mxGeometry x="80" y="20" width="640" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="faceid2" value="&lt;b&gt;User&lt;/b&gt;" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;size=50;fillColor=#F8CECC;strokeColor=#B85450;strokeWidth=2;fontSize=15;fontColor=#16152B;" parent="1" vertex="1">
+          <mxGeometry x="90" y="110" width="180" height="1200" as="geometry" />
+        </mxCell>
+        <mxCell id="faceid3" value="" style="rounded=0;html=1;fillColor=#F8CECC;strokeColor=#B85450;strokeWidth=1.5;" parent="1" vertex="1">
+          <mxGeometry x="173" y="186" width="14" height="1104" as="geometry" />
+        </mxCell>
+        <mxCell id="faceid4" value="&lt;b&gt;:GUI&lt;/b&gt;" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;size=50;fillColor=#D5E8D4;strokeColor=#82B366;strokeWidth=2;fontSize=15;fontColor=#16152B;" parent="1" vertex="1">
+          <mxGeometry x="390" y="110" width="180" height="1200" as="geometry" />
+        </mxCell>
+        <mxCell id="faceid5" value="" style="rounded=0;html=1;fillColor=#D5E8D4;strokeColor=#82B366;strokeWidth=1.5;" parent="1" vertex="1">
+          <mxGeometry x="473" y="186" width="14" height="1104" as="geometry" />
+        </mxCell>
+        <mxCell id="faceid6" value="&lt;b&gt;:Application&lt;/b&gt;" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;size=50;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=2;fontSize=15;fontColor=#16152B;" parent="1" vertex="1">
+          <mxGeometry x="690" y="110" width="180" height="1200" as="geometry" />
+        </mxCell>
+        <mxCell id="faceid7" value="" style="rounded=0;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1.5;" parent="1" vertex="1">
+          <mxGeometry x="773" y="254" width="14" height="971" as="geometry" />
+        </mxCell>
+        <mxCell id="faceid8" value="&lt;b&gt;:Device (Face ID / Fingerprint)&lt;/b&gt;" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;size=50;fillColor=#DDF5F3;strokeColor=#0E8C83;strokeWidth=2;fontSize=15;fontColor=#16152B;" parent="1" vertex="1">
+          <mxGeometry x="990" y="110" width="180" height="510" as="geometry" />
+        </mxCell>
+        <mxCell id="faceid9" value="" style="rounded=0;html=1;fillColor=#DDF5F3;strokeColor=#0E8C83;strokeWidth=1.5;" parent="1" vertex="1">
+          <mxGeometry x="1073" y="280" width="14" height="330" as="geometry" />
+        </mxCell>
+        <mxCell id="faceid10" value="&lt;b&gt;:Database (Firebase)&lt;/b&gt;" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;size=50;fillColor=#FFE6CC;strokeColor=#D79B00;strokeWidth=2;fontSize=15;fontColor=#16152B;" parent="1" vertex="1">
+          <mxGeometry x="1290" y="110" width="180" height="1200" as="geometry" />
+        </mxCell>
+        <mxCell id="faceid11" value="" style="rounded=0;html=1;fillColor=#FFE6CC;strokeColor=#D79B00;strokeWidth=1.5;" parent="1" vertex="1">
+          <mxGeometry x="1373" y="510" width="14" height="320" as="geometry" />
+        </mxCell>
+        <mxCell id="faceid12" value="" style="rounded=0;html=1;fillColor=none;strokeColor=#5E5D78;strokeWidth=1.5;" parent="1" vertex="1">
+          <mxGeometry x="100" y="804" width="1240" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="faceid13" value="SUCCESS" style="rounded=0;html=1;fillColor=#97D077;strokeColor=#5E5D78;fontSize=13;fontStyle=1;fontColor=#16152B;" parent="1" vertex="1">
+          <mxGeometry x="100" y="804" width="90" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="faceid14" value="" style="rounded=0;html=1;fillColor=none;strokeColor=#5E5D78;strokeWidth=1.5;" parent="1" vertex="1">
+          <mxGeometry x="100" y="974" width="1240" height="148" as="geometry" />
+        </mxCell>
+        <mxCell id="faceid15" value="ERROR" style="rounded=0;html=1;fillColor=#EA6B66;strokeColor=#5E5D78;fontSize=13;fontStyle=1;fontColor=#16152B;" parent="1" vertex="1">
+          <mxGeometry x="100" y="974" width="90" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="faceid16" value="&lt;b&gt;Tap &quot;Use Face ID / Fingerprint&quot;&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#5E5D78&quot;&gt;on Sign In page&lt;/font&gt;" style="html=1;endArrow=block;endFill=1;endSize=8;strokeColor=#16152B;strokeWidth=1.5;fontSize=13;fontColor=#16152B;labelBackgroundColor=none;verticalAlign=bottom;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="187" y="240" as="sourcePoint" />
+            <mxPoint x="473" y="240" as="targetPoint" />
+            <mxPoint y="-2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="faceid17" value="&lt;b&gt;biometricSignIn()&lt;/b&gt;" style="html=1;endArrow=block;endFill=1;endSize=8;strokeColor=#16152B;strokeWidth=1.5;fontSize=13;fontColor=#16152B;labelBackgroundColor=none;verticalAlign=bottom;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="487" y="280" as="sourcePoint" />
+            <mxPoint x="773" y="280" as="targetPoint" />
+            <mxPoint y="-4" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="faceid18" value="&lt;b&gt;authenticateAsync()&lt;/b&gt;" style="html=1;endArrow=block;endFill=1;endSize=8;strokeColor=#16152B;strokeWidth=1.5;fontSize=13;fontColor=#16152B;labelBackgroundColor=none;verticalAlign=bottom;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="787" y="320" as="sourcePoint" />
+            <mxPoint x="1073" y="320" as="targetPoint" />
+            <mxPoint y="-4" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="faceid21" value="" style="html=1;endArrow=block;endFill=1;endSize=8;strokeColor=#16152B;strokeWidth=1.5;rounded=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1087" y="520" as="sourcePoint" />
+            <mxPoint x="1087" y="550" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1127" y="520" />
+              <mxPoint x="1127" y="550" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="faceid22" value="&lt;b&gt;Verify face or fingerprint&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#5E5D78&quot;&gt;authenticateAsync() → result.success&lt;/font&gt;" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=13;fontColor=#16152B;" parent="1" vertex="1">
+          <mxGeometry x="1137" y="510" width="210" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="faceid24" value="&lt;b&gt;serverSignIn&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#5E5D78&quot;&gt;(Email &amp;amp; Password)&lt;/font&gt;" style="html=1;endArrow=block;endFill=1;endSize=8;strokeColor=#16152B;strokeWidth=1.5;fontSize=13;fontColor=#16152B;labelBackgroundColor=none;verticalAlign=bottom;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="787" y="669.29" as="sourcePoint" />
+            <mxPoint x="1373" y="669.29" as="targetPoint" />
+            <mxPoint y="-2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="faceid25" value="" style="html=1;endArrow=block;endFill=1;endSize=8;strokeColor=#16152B;strokeWidth=1.5;rounded=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1387" y="690" as="sourcePoint" />
+            <mxPoint x="1387" y="720" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1427" y="690" />
+              <mxPoint x="1427" y="720" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="faceid26" value="&lt;b&gt;Validate Email &amp;amp; Password, count failed tries&lt;/b&gt;" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=13;fontColor=#16152B;" parent="1" vertex="1">
+          <mxGeometry x="1437" y="680" width="210" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="faceid28" value="&lt;b&gt;finishSignIn(token)&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#5E5D78&quot;&gt;(role)&lt;/font&gt;" style="html=1;endArrow=block;endFill=1;endSize=8;strokeColor=#16152B;strokeWidth=1.5;fontSize=13;fontColor=#16152B;labelBackgroundColor=none;verticalAlign=bottom;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="773" y="860" as="sourcePoint" />
+            <mxPoint x="487" y="860" as="targetPoint" />
+            <mxPoint y="-2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="faceid30" value="&lt;b&gt;setError(W.biometric.notRecognized)&lt;/b&gt;" style="html=1;endArrow=block;endFill=1;endSize=8;strokeColor=#16152B;strokeWidth=1.5;fontSize=13;fontColor=#16152B;labelBackgroundColor=none;verticalAlign=bottom;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="773" y="1008" as="sourcePoint" />
+            <mxPoint x="487" y="1008" as="targetPoint" />
+            <mxPoint y="-4" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="faceid32" value="Turned on at an earlier Sign In by ticking “Use Face ID / Fingerprint next time”." style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=left;spacingLeft=12;fillColor=#F2F2F7;strokeColor=#DAD9E8;fontSize=13;fontColor=#16152B;" parent="1" vertex="1">
+          <mxGeometry x="1437" y="220" width="243" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="HVj_cT1cqvUCkdojcFlq-2" value="&lt;b&gt;saved &quot;Email &amp;amp; Password&quot;&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#5E5D78&quot;&gt;(phone secure storage)&lt;/font&gt;" style="html=1;endArrow=block;endFill=1;endSize=8;strokeColor=#16152B;strokeWidth=1.5;fontSize=13;fontColor=#16152B;labelBackgroundColor=none;verticalAlign=bottom;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1073" y="580" as="sourcePoint" />
+            <mxPoint x="787" y="580" as="targetPoint" />
+            <mxPoint y="-4" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HVj_cT1cqvUCkdojcFlq-3" value="&lt;b&gt;{ status: &#39;ok&#39;, token, role }&lt;/b&gt;" style="html=1;endArrow=block;endFill=1;endSize=8;strokeColor=#16152B;strokeWidth=1.5;fontSize=13;fontColor=#16152B;labelBackgroundColor=none;verticalAlign=bottom;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1373" y="760" as="sourcePoint" />
+            <mxPoint x="787" y="760" as="targetPoint" />
+            <mxPoint y="-2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HVj_cT1cqvUCkdojcFlq-4" value="&lt;b&gt;Team Member / Manager / Admin Dashboard&lt;/b&gt;" style="html=1;endArrow=block;endFill=1;endSize=8;strokeColor=#16152B;strokeWidth=1.5;fontSize=13;fontColor=#16152B;labelBackgroundColor=none;verticalAlign=bottom;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="473" y="900" as="sourcePoint" />
+            <mxPoint x="187" y="900" as="targetPoint" />
+            <mxPoint y="-2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HVj_cT1cqvUCkdojcFlq-5" value="&lt;b&gt;&quot;Sign In&quot; screen&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#5E5D78&quot;&gt;“Face ID / Fingerprint sign-in didn’t work.&lt;/font&gt;&lt;div&gt;&lt;font color=&quot;#5E5D78&quot;&gt;&amp;nbsp;Sign In with your password.”&lt;/font&gt;&lt;/div&gt;" style="html=1;endArrow=block;endFill=1;endSize=8;strokeColor=#16152B;strokeWidth=1.5;fontSize=13;fontColor=#16152B;labelBackgroundColor=none;verticalAlign=bottom;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="473" y="1060" as="sourcePoint" />
+            <mxPoint x="187" y="1060" as="targetPoint" />
+            <mxPoint y="-2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qBbO97lwB2ydXMQInGEi-1" value="&lt;b&gt;Prompt: “Sign In to Software Teams”&lt;/b&gt;" style="html=1;endArrow=block;endFill=1;endSize=8;strokeColor=#16152B;strokeWidth=1.5;fontSize=13;fontColor=#16152B;labelBackgroundColor=none;verticalAlign=bottom;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="473" y="410" as="sourcePoint" />
+            <mxPoint x="187" y="410" as="targetPoint" />
+            <mxPoint y="-4" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qBbO97lwB2ydXMQInGEi-2" value="&lt;b&gt;Prompt: “Sign In to Software Teams”&lt;/b&gt;" style="html=1;endArrow=block;endFill=1;endSize=8;strokeColor=#16152B;strokeWidth=1.5;fontSize=13;fontColor=#16152B;labelBackgroundColor=none;verticalAlign=bottom;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1073" y="360" as="sourcePoint" />
+            <mxPoint x="787" y="360" as="targetPoint" />
+            <mxPoint y="-4" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qBbO97lwB2ydXMQInGEi-3" value="&lt;b&gt;Prompt: “Sign In to Software Teams”&lt;/b&gt;" style="html=1;endArrow=block;endFill=1;endSize=8;strokeColor=#16152B;strokeWidth=1.5;fontSize=13;fontColor=#16152B;labelBackgroundColor=none;verticalAlign=bottom;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="773" y="390" as="sourcePoint" />
+            <mxPoint x="487" y="390" as="targetPoint" />
+            <mxPoint y="-4" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qBbO97lwB2ydXMQInGEi-4" value="&lt;b&gt;Scan face or fingerprint&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#5E5D78&quot;&gt;authenticateAsync()&lt;/font&gt;" style="html=1;endArrow=block;endFill=1;endSize=8;strokeColor=#16152B;strokeWidth=1.5;fontSize=13;fontColor=#16152B;labelBackgroundColor=none;verticalAlign=bottom;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="187" y="460" as="sourcePoint" />
+            <mxPoint x="473" y="460" as="targetPoint" />
+            <mxPoint y="-4" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qBbO97lwB2ydXMQInGEi-5" value="&lt;b&gt;Scan face or fingerprint&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#5E5D78&quot;&gt;authenticateAsync()&lt;/font&gt;" style="html=1;endArrow=block;endFill=1;endSize=8;strokeColor=#16152B;strokeWidth=1.5;fontSize=13;fontColor=#16152B;labelBackgroundColor=none;verticalAlign=bottom;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="487" y="480" as="sourcePoint" />
+            <mxPoint x="773" y="480" as="targetPoint" />
+            <mxPoint y="-4" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qBbO97lwB2ydXMQInGEi-6" value="&lt;b&gt;Scan face or fingerprint&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#5E5D78&quot;&gt;authenticateAsync()&lt;/font&gt;" style="html=1;endArrow=block;endFill=1;endSize=8;strokeColor=#16152B;strokeWidth=1.5;fontSize=13;fontColor=#16152B;labelBackgroundColor=none;verticalAlign=bottom;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="787" y="500" as="sourcePoint" />
+            <mxPoint x="1073" y="500" as="targetPoint" />
+            <mxPoint y="-4" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lk-frame" value="" style="rounded=0;html=1;fillColor=none;strokeColor=#5E5D78;strokeWidth=1.5;" parent="1" vertex="1">
+          <mxGeometry x="100" y="1132" width="1240" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="lk-tab" value="LOCKED" style="rounded=0;html=1;fillColor=#FFD966;strokeColor=#5E5D78;fontSize=13;fontStyle=1;fontColor=#16152B;" parent="1" vertex="1">
+          <mxGeometry x="100" y="1132" width="90" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="lk-guard" value="[failedAttempts &amp;gt;= 5 or lockUntil &amp;gt; now]" style="text;html=1;align=left;verticalAlign=top;spacing=0;fontSize=13;fontStyle=1;fontColor=#16152B;" parent="1" vertex="1">
+          <mxGeometry x="200" y="1136" width="330" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="lk-ret" value="&lt;b&gt;{ status: &#39;locked&#39;, lockUntil }&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#5E5D78&quot;&gt;returned by serverSignIn()&lt;/font&gt;" style="html=1;endArrow=block;endFill=1;endSize=8;strokeColor=#16152B;strokeWidth=1.5;fontSize=13;fontColor=#16152B;labelBackgroundColor=none;verticalAlign=bottom;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="773" y="1200" as="sourcePoint" />
+            <mxPoint x="487" y="1200" as="targetPoint" />
+            <mxPoint y="-2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lk-box" value="&lt;b&gt;Locked:&lt;/b&gt; “Account locked. Try again in 5 minutes.”" style="rounded=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#F8CECC;strokeColor=#B85450;strokeWidth=1.5;fontSize=12;fontColor=#16152B;align=center;verticalAlign=middle;" parent="1" vertex="1">
+          <mxGeometry x="200" y="1236" width="260" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="lk-go" value="&lt;b&gt;router.replace(&#39;/locked&#39;)&lt;/b&gt;" style="html=1;endArrow=block;endFill=1;endSize=8;strokeColor=#16152B;strokeWidth=1.5;fontSize=13;fontColor=#16152B;labelBackgroundColor=none;verticalAlign=bottom;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="473" y="1224" as="sourcePoint" />
+            <mxPoint x="187" y="1224" as="targetPoint" />
+            <mxPoint y="-2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="enc-l1" value="(encrypted Keychain / Keystore)" style="text;html=1;align=center;verticalAlign=top;fontStyle=2;fontSize=11;fontColor=#1E7B45;whiteSpace=wrap;" parent="1" vertex="1">
+          <mxGeometry x="830" y="584" width="220" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="enc-l2" value="(HTTPS, encrypted)" style="text;html=1;align=center;verticalAlign=top;fontStyle=2;fontSize=11;fontColor=#1E7B45;whiteSpace=wrap;" parent="1" vertex="1">
+          <mxGeometry x="1000" y="673" width="200" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="enc-n1" value="&lt;b&gt;Security of Email &amp;amp; Password&lt;/b&gt;&lt;br&gt;&lt;ul&gt;&lt;li&gt;The Email and Password are saved encrypted in the phone’s Keychain (iOS) / Keystore (Android) by SecureStore, readable only on this phone while it is unlocked.&lt;/li&gt;&lt;li&gt;serverSignIn() sends them over HTTPS (encrypted in transit), with the same lock after 5 failed tries.&lt;/li&gt;&lt;li&gt;On the web no password is sent: a passkey proves the user with public-key cryptography.&lt;/li&gt;&lt;/ul&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=left;spacingLeft=12;fillColor=#F2F2F7;strokeColor=#DAD9E8;fontSize=13;fontColor=#16152B;" parent="1" vertex="1">
+          <mxGeometry x="1437" y="340" width="243" height="300" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,482 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/26.2.15 Chrome/134.0.6998.205 Electron/35.2.1 Safari/537.36" version="26.2.15">
+  <diagram id="d" name="Finite State Machine Diagram Level 0 - Sprint 1">
+    <mxGraphModel dx="5000" dy="2520" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="3740" pageHeight="2490" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Finite State Machine Diagram Level 0 - Sprint 1" style="text;html=1;align=center;fontSize=22;fontStyle=1;fontColor=#16152B;" parent="1" vertex="1">
+          <mxGeometry x="1370" y="10" width="1000" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="big" value="" style="rounded=1;arcSize=3;html=1;fillColor=#F5F5F5;strokeColor=#16152B;strokeWidth=1.8;" parent="1" vertex="1">
+          <mxGeometry x="410" y="190" width="2890" height="1900" as="geometry" />
+        </mxCell>
+        <mxCell id="start" value="" style="ellipse;html=1;fillColor=#000000;strokeColor=#000000;" parent="1" vertex="1">
+          <mxGeometry x="1955" y="110" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="end" value="" style="ellipse;html=1;fillColor=#000000;strokeColor=#000000;" parent="1" vertex="1">
+          <mxGeometry x="520" y="2150" width="30" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="st-W" value="&lt;b&gt;Welcome&lt;/b&gt;" style="swimlane;html=1;whiteSpace=wrap;startSize=30;rounded=0;fillColor=#EFEAFE;swimlaneFillColor=#FFFFFF;strokeColor=#6A3BF2;strokeWidth=1.5;fontSize=14;fontColor=#16152B;fontStyle=1;collapsible=0;" parent="1" vertex="1">
+          <mxGeometry x="1760" y="230" width="420" height="330" as="geometry" />
+        </mxCell>
+        <mxCell id="tx-W" value="&lt;font color=&quot;#C62828&quot;&gt;&lt;b&gt;Entry/&lt;/b&gt;&lt;/font&gt; Run App from the start;&amp;nbsp;&lt;div&gt;handleSignOut() → signOut() from “Sign In” state&lt;br&gt;&lt;font color=&quot;#C62828&quot;&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#C62828&quot;&gt;&lt;b&gt;Do/&lt;/b&gt;&lt;/font&gt; Show the logo and tagline; after 5 seconds (WELCOME_MS) setReady(true) shows Sign In, Sign Up and About Me&lt;br&gt;&lt;font color=&quot;#C62828&quot;&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#C62828&quot;&gt;&lt;b&gt;Exit/&lt;/b&gt;&lt;/font&gt; router.push(&#39;/about-me&#39;) to “About Me” state;&amp;nbsp;&lt;/div&gt;&lt;div&gt;router.push(&#39;/sign-in&#39;) → getRememberedEmail() to “Remember Me” state;&amp;nbsp;&lt;/div&gt;&lt;div&gt;router.push(&#39;/sign-in&#39;) → router.push(&#39;/reset-password&#39;) to “Reset Password” state;&amp;nbsp;&lt;/div&gt;&lt;div&gt;router.push(&#39;/sign-up&#39;) to “Sign Up” state;&amp;nbsp;&lt;/div&gt;&lt;div&gt;router.push(&#39;/sign-in&#39;) → handleBiometric() to “Use Face ID / Fingerprint” state;&amp;nbsp;&lt;/div&gt;&lt;div&gt;router.push(&#39;/sign-in&#39;) to “Sign In” state&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fontSize=12.5;fontColor=#16152B;" parent="st-W" vertex="1" connectable="0">
+          <mxGeometry y="30" width="420" height="300" as="geometry" />
+        </mxCell>
+        <mxCell id="st-S" value="&lt;b&gt;Sign In&lt;/b&gt;" style="swimlane;html=1;whiteSpace=wrap;startSize=30;rounded=0;fillColor=#E3EDFF;swimlaneFillColor=#FFFFFF;strokeColor=#1F6BFF;strokeWidth=1.5;fontSize=14;fontColor=#16152B;fontStyle=1;collapsible=0;" parent="1" vertex="1">
+          <mxGeometry x="760" y="790" width="420" height="380" as="geometry" />
+        </mxCell>
+        <mxCell id="tx-S" value="&lt;font color=&quot;#C62828&quot;&gt;&lt;b&gt;Entry/&lt;/b&gt;&lt;/font&gt; router.push(&#39;/sign-in&#39;) from “Welcome” state;&lt;div&gt;status &#39;invalid&#39;: setError() from this state; biometricSignIn() → handleResult(data) from “Use Face ID / Fingerprint” state;&amp;nbsp;&lt;/div&gt;&lt;div&gt;status &#39;invalid&#39; or cancelled: setError() from “Use Face ID / Fingerprint” state;&amp;nbsp;&lt;/div&gt;&lt;div&gt;router.replace(&#39;/team-member-dashboard&#39;) from “Sign Up” state; confirmPasswordReset(): router.replace(&#39;/sign-in&#39;) from “Reset Password” state;&amp;nbsp;&lt;/div&gt;&lt;div&gt;Back: router.replace(&#39;/sign-in&#39;) from “Reset Password” state; getRememberedPassword(saved) → setPassword() from “Remember Me” state;&amp;nbsp;&lt;/div&gt;&lt;div&gt;setAwaitingRole(true) → router.replace(dashboardPath(role)) from “Remember Me” state&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;font color=&quot;#C62828&quot;&gt;&lt;b&gt;Do/&lt;/b&gt;&lt;/font&gt; Wait for Email and Password; handleSubmit() → serverSignIn() → handleResult(data). Inside this state are Verify Sign In, Locked and Dashboard (see FSM Sign In Level 1)&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;font color=&quot;#C62828&quot;&gt;&lt;b&gt;Exit/&lt;/b&gt;&lt;/font&gt; Close App to the end; handleSignOut() → signOut() to “Welcome” state;&amp;nbsp;&lt;/div&gt;&lt;div&gt;status &#39;invalid&#39;: setError() to this state; Forgot Password? router.replace(&#39;/reset-password&#39;) to “Reset Password” state; status &#39;ok&#39;: saveRememberMe(rememberMe, email) to “Remember Me” state&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fontSize=12.5;fontColor=#16152B;" parent="st-S" vertex="1" connectable="0">
+          <mxGeometry y="20" width="420" height="300" as="geometry" />
+        </mxCell>
+        <mxCell id="st-U" value="&lt;b&gt;Sign Up&lt;/b&gt;" style="swimlane;html=1;whiteSpace=wrap;startSize=30;rounded=0;fillColor=#E3F6EA;swimlaneFillColor=#FFFFFF;strokeColor=#1E8E4E;strokeWidth=1.5;fontSize=14;fontColor=#16152B;fontStyle=1;collapsible=0;" parent="1" vertex="1">
+          <mxGeometry x="1700" y="760" width="420" height="330" as="geometry" />
+        </mxCell>
+        <mxCell id="tx-U" value="&lt;font color=&quot;#C62828&quot;&gt;&lt;b&gt;Entry/&lt;/b&gt;&lt;/font&gt; router.push(&#39;/sign-up&#39;) from “Welcome” state;&amp;nbsp;&lt;div&gt;handleSubmit() fails: setError() from this state&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;font color=&quot;#C62828&quot;&gt;&lt;b&gt;Do/&lt;/b&gt;&lt;/font&gt; Wait for Email, Password and Confirm Password; handleSubmit() → createUserWithEmailAndPassword() → setDoc() saves role “Team Member” → refreshRole()&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;font color=&quot;#C62828&quot;&gt;&lt;b&gt;Exit/&lt;/b&gt;&lt;/font&gt; handleSubmit() fails: setError() to this state; router.replace(&#39;/team-member-dashboard&#39;) to “Sign In” state&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fontSize=12.5;fontColor=#16152B;" parent="st-U" vertex="1" connectable="0">
+          <mxGeometry y="30" width="420" height="300" as="geometry" />
+        </mxCell>
+        <mxCell id="st-M" value="&lt;b&gt;Remember Me&lt;/b&gt;" style="swimlane;html=1;whiteSpace=wrap;startSize=30;rounded=0;fillColor=#FCE7F3;swimlaneFillColor=#FFFFFF;strokeColor=#BE185D;strokeWidth=1.5;fontSize=14;fontColor=#16152B;fontStyle=1;collapsible=0;" parent="1" vertex="1">
+          <mxGeometry x="2530" y="710" width="420" height="330" as="geometry" />
+        </mxCell>
+        <mxCell id="tx-M" value="&lt;font color=&quot;#C62828&quot;&gt;&lt;b&gt;Entry/&lt;/b&gt;&lt;/font&gt; router.push(&#39;/sign-in&#39;) → getRememberedEmail() from “Welcome” state;&amp;nbsp;&lt;div&gt;status &#39;ok&#39;: saveRememberMe(rememberMe, email) from “Sign In” state&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;font color=&quot;#C62828&quot;&gt;&lt;b&gt;Do/&lt;/b&gt;&lt;/font&gt; getRememberedEmail() reads the saved Email from the database and getRememberedPassword() reads the saved Password from the browser; after a Sign In, saveRememberMe() and saveRememberedPassword() save or forget them&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;font color=&quot;#C62828&quot;&gt;&lt;b&gt;Exit/&lt;/b&gt;&lt;/font&gt; setAwaitingRole(true) → router.replace(dashboardPath(role)) to “Sign In” state;&amp;nbsp;&lt;/div&gt;&lt;div&gt;getRememberedPassword(saved) → setPassword() to “Sign In” state&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fontSize=12.5;fontColor=#16152B;" parent="st-M" vertex="1" connectable="0">
+          <mxGeometry y="30" width="420" height="300" as="geometry" />
+        </mxCell>
+        <mxCell id="st-F" value="&lt;b&gt;Use Face ID / Fingerprint&lt;/b&gt;" style="swimlane;html=1;whiteSpace=wrap;startSize=30;rounded=0;fillColor=#DDF5F3;swimlaneFillColor=#FFFFFF;strokeColor=#0E8C83;strokeWidth=1.5;fontSize=14;fontColor=#16152B;fontStyle=1;collapsible=0;" parent="1" vertex="1">
+          <mxGeometry x="1250" y="1150" width="420" height="330" as="geometry" />
+        </mxCell>
+        <mxCell id="tx-F" value="&lt;font color=&quot;#C62828&quot;&gt;&lt;b&gt;Entry/&lt;/b&gt;&lt;/font&gt; router.push(&#39;/sign-in&#39;) → handleBiometric() from “Welcome” state&lt;div&gt;&lt;br&gt;&lt;font color=&quot;#C62828&quot;&gt;&lt;b&gt;Do/&lt;/b&gt;&lt;/font&gt; Shows only after enableBiometric() turned it on at an earlier Sign In. biometricSignIn() → authenticateAsync() shows “Sign In to Software Teams” and scans the face or fingerprint, then serverSignIn() with the saved Email and Password&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;font color=&quot;#C62828&quot;&gt;&lt;b&gt;Exit/&lt;/b&gt;&lt;/font&gt; status &#39;invalid&#39; or cancelled: setError() to “Sign In” state;&lt;/div&gt;&lt;div&gt;&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(22, 21, 43), rgb(217, 216, 235));&quot;&gt;biometricSignIn() → handleResult(data) to “Sign In” state&lt;/span&gt;&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fontSize=12.5;fontColor=#16152B;" parent="st-F" vertex="1" connectable="0">
+          <mxGeometry y="30" width="420" height="300" as="geometry" />
+        </mxCell>
+        <mxCell id="st-R" value="&lt;b&gt;Reset Password&lt;/b&gt;" style="swimlane;html=1;whiteSpace=wrap;startSize=30;rounded=0;fillColor=#FDECEC;swimlaneFillColor=#FFFFFF;strokeColor=#B42323;strokeWidth=1.5;fontSize=14;fontColor=#16152B;fontStyle=1;collapsible=0;" parent="1" vertex="1">
+          <mxGeometry x="2130" y="1150" width="420" height="330" as="geometry" />
+        </mxCell>
+        <mxCell id="tx-R" value="&lt;font color=&quot;#C62828&quot;&gt;&lt;b&gt;Entry/&lt;/b&gt;&lt;/font&gt; router.push(&#39;/sign-in&#39;) → router.push(&#39;/reset-password&#39;) from “Welcome” state;&amp;nbsp;&lt;div&gt;confirmPasswordReset() fails: setError() from this state;&amp;nbsp;&lt;/div&gt;&lt;div&gt;Forgot Password? router.replace(&#39;/reset-password&#39;) from “Sign In” state;&amp;nbsp;&lt;/div&gt;&lt;div&gt;sendPasswordResetEmail(): setSent(true) from this state&lt;br&gt;&lt;font color=&quot;#C62828&quot;&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#C62828&quot;&gt;&lt;b&gt;Do/&lt;/b&gt;&lt;/font&gt; Verify Email: wait for Email; handleSubmit() → sendPasswordResetEmail(), show “Check your email for a reset link.” Open reset link (?oobCode): wait for New Password and Confirm New Password; handleSubmit() → confirmPasswordReset()&lt;br&gt;&lt;font color=&quot;#C62828&quot;&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#C62828&quot;&gt;&lt;b&gt;Exit/&lt;/b&gt;&lt;/font&gt; confirmPasswordReset() fails: setError() to this state;&amp;nbsp;&lt;/div&gt;&lt;div&gt;Back: router.replace(&#39;/sign-in&#39;) to “Sign In” state;&lt;/div&gt;&lt;div&gt;confirmPasswordReset(): router.replace(&#39;/sign-in&#39;) to “Sign In” state;&lt;/div&gt;&lt;div&gt;&amp;nbsp;sendPasswordResetEmail(): setSent(true) to this state&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fontSize=12.5;fontColor=#16152B;" parent="st-R" vertex="1" connectable="0">
+          <mxGeometry y="30" width="420" height="300" as="geometry" />
+        </mxCell>
+        <mxCell id="st-A" value="&lt;b&gt;About Me&lt;/b&gt;" style="swimlane;html=1;whiteSpace=wrap;startSize=30;rounded=0;fillColor=#FFF3D6;swimlaneFillColor=#FFFFFF;strokeColor=#B7791F;strokeWidth=1.5;fontSize=14;fontColor=#16152B;fontStyle=1;collapsible=0;" parent="1" vertex="1">
+          <mxGeometry x="2830" y="230" width="420" height="330" as="geometry" />
+        </mxCell>
+        <mxCell id="tx-A" value="&lt;font color=&quot;#C62828&quot;&gt;&lt;b&gt;Entry/&lt;/b&gt;&lt;/font&gt; router.push(&#39;/about-me&#39;) from “Welcome” state&lt;div&gt;&lt;br&gt;&lt;font color=&quot;#C62828&quot;&gt;&lt;b&gt;Do/&lt;/b&gt;&lt;/font&gt; Show the logo, tagline, what the app is, who it’s for and credits&lt;br&gt;&lt;font color=&quot;#C62828&quot;&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font color=&quot;#C62828&quot;&gt;&lt;b&gt;Exit/&lt;/b&gt;&lt;/font&gt; Close App&lt;/div&gt;" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacingLeft=8;spacingRight=8;spacingTop=4;fontSize=12.5;fontColor=#16152B;" parent="st-A" vertex="1" connectable="0">
+          <mxGeometry y="30" width="420" height="300" as="geometry" />
+        </mxCell>
+        <mxCell id="tr0" value="" style="html=1;endArrow=block;endFill=1;endSize=7;strokeColor=#1A1A1A;strokeWidth=1.4;rounded=0;jumpStyle=arc;jumpSize=10;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1970" y="140" as="sourcePoint" />
+            <mxPoint x="1970" y="230" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tr0-l0" value="Run App" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11.5;fontColor=#16152B;labelBackgroundColor=#FFFFFF;" parent="tr0" vertex="1" connectable="0">
+          <mxGeometry x="0.4" relative="1" as="geometry">
+            <mxPoint y="-43" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tr1" value="" style="html=1;endArrow=block;endFill=1;endSize=7;strokeColor=#1A1A1A;strokeWidth=1.4;rounded=0;jumpStyle=arc;jumpSize=10;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1760" y="290" as="sourcePoint" />
+            <mxPoint x="910" y="790" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="910" y="290" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tr1-l0" value="router.push(&#39;/sign-in&#39;)" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11.5;fontColor=#16152B;labelBackgroundColor=#FFFFFF;" parent="tr1" vertex="1" connectable="0">
+          <mxGeometry x="-0.9571" relative="1" as="geometry">
+            <mxPoint x="-40" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tr1-l1" value="router.push(&#39;/sign-in&#39;)" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11.5;fontColor=#16152B;labelBackgroundColor=#FFFFFF;" parent="tr1" vertex="1" connectable="0">
+          <mxGeometry x="0.2857" relative="1" as="geometry">
+            <mxPoint x="10" y="460" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tr2" value="" style="html=1;endArrow=block;endFill=1;endSize=7;strokeColor=#1A1A1A;strokeWidth=1.4;rounded=0;jumpStyle=arc;jumpSize=10;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1050" y="790" as="sourcePoint" />
+            <mxPoint x="1760" y="400" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1050" y="400" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tr2-l0" value="handleSignOut() →&lt;br&gt;signOut()" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11.5;fontColor=#16152B;labelBackgroundColor=#FFFFFF;" parent="tr2" vertex="1" connectable="0">
+          <mxGeometry x="-0.9478" relative="1" as="geometry">
+            <mxPoint x="10" y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tr2-l1" value="handleSignOut() →&lt;br&gt;signOut()" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11.5;fontColor=#16152B;labelBackgroundColor=#FFFFFF;" parent="tr2" vertex="1" connectable="0">
+          <mxGeometry x="0.9478" relative="1" as="geometry">
+            <mxPoint x="-60" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tr3" value="" style="html=1;endArrow=block;endFill=1;endSize=7;strokeColor=#1A1A1A;strokeWidth=1.4;rounded=0;jumpStyle=arc;jumpSize=10;entryX=0.832;entryY=0.006;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" edge="1" target="st-F">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1820" y="560" as="sourcePoint" />
+            <mxPoint x="1420" y="1100" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1820" y="670" />
+              <mxPoint x="1599" y="670" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tr3-l0" value="router.push(&#39;/sign-in&#39;) →&lt;br&gt;handleBiometric()" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11.5;fontColor=#16152B;labelBackgroundColor=#FFFFFF;" parent="tr3" vertex="1" connectable="0">
+          <mxGeometry x="-0.9552" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tr3-l1" value="router.push(&#39;/sign-in&#39;) →&lt;br&gt;handleBiometric()" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11.5;fontColor=#16152B;labelBackgroundColor=#FFFFFF;" parent="tr3" vertex="1" connectable="0">
+          <mxGeometry x="0.9552" relative="1" as="geometry">
+            <mxPoint x="1" y="-44" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tr4" value="" style="html=1;endArrow=block;endFill=1;endSize=7;strokeColor=#1A1A1A;strokeWidth=1.4;rounded=0;jumpStyle=arc;jumpSize=10;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1970" y="560" as="sourcePoint" />
+            <mxPoint x="1970" y="760" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tr4-l0" value="router.push(&#39;/sign-up&#39;)" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11.5;fontColor=#16152B;labelBackgroundColor=#FFFFFF;" parent="tr4" vertex="1" connectable="0">
+          <mxGeometry x="-0.7857" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tr4-l1" value="router.push(&#39;/sign-up&#39;)" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11.5;fontColor=#16152B;labelBackgroundColor=#FFFFFF;" parent="tr4" vertex="1" connectable="0">
+          <mxGeometry x="0.7857" relative="1" as="geometry">
+            <mxPoint x="1" y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tr5" value="" style="html=1;endArrow=block;endFill=1;endSize=7;strokeColor=#1A1A1A;strokeWidth=1.4;rounded=0;jumpStyle=arc;jumpSize=10;entryX=0.547;entryY=0.003;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" edge="1" target="st-R">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="2150" y="560" as="sourcePoint" />
+            <mxPoint x="2360" y="1120" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="2150" y="670" />
+              <mxPoint x="2360" y="670" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tr5-l0" value="router.push(&#39;/sign-in&#39;) →&lt;br&gt;router.push(&#39;/reset-password&#39;)" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11.5;fontColor=#16152B;labelBackgroundColor=#FFFFFF;" parent="tr5" vertex="1" connectable="0">
+          <mxGeometry x="-0.9474" relative="1" as="geometry">
+            <mxPoint x="20" y="10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tr5-l1" value="router.push(&#39;/sign-in&#39;) →&lt;br&gt;router.push(&#39;/reset-password&#39;)" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11.5;fontColor=#16152B;labelBackgroundColor=#FFFFFF;" parent="tr5" vertex="1" connectable="0">
+          <mxGeometry x="0.9474" relative="1" as="geometry">
+            <mxPoint x="-10" y="-20" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tr6" value="" style="html=1;endArrow=block;endFill=1;endSize=7;strokeColor=#1A1A1A;strokeWidth=1.4;rounded=0;jumpStyle=arc;jumpSize=10;entryX=0.377;entryY=0.005;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" edge="1" target="st-M">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="2180" y="400" as="sourcePoint" />
+            <mxPoint x="2810" y="960" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="2688" y="400" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tr6-l0" value="router.push(&#39;/sign-in&#39;) →&lt;br&gt;getRememberedEmail()" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11.5;fontColor=#16152B;labelBackgroundColor=#FFFFFF;" parent="tr6" vertex="1" connectable="0">
+          <mxGeometry x="-0.9496" relative="1" as="geometry">
+            <mxPoint x="60" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tr6-l1" value="router.push(&#39;/sign-in&#39;) →&lt;br&gt;getRememberedEmail()" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11.5;fontColor=#16152B;labelBackgroundColor=#FFFFFF;" parent="tr6" vertex="1" connectable="0">
+          <mxGeometry x="0.9496" relative="1" as="geometry">
+            <mxPoint x="2" y="-21" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tr7" value="" style="html=1;endArrow=block;endFill=1;endSize=7;strokeColor=#1A1A1A;strokeWidth=1.4;rounded=0;jumpStyle=arc;jumpSize=10;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="2180" y="290" as="sourcePoint" />
+            <mxPoint x="2830" y="290" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="2620" y="290" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tr7-l0" value="router.push(&#39;/about-me&#39;)" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11.5;fontColor=#16152B;labelBackgroundColor=#FFFFFF;" parent="tr7" vertex="1" connectable="0">
+          <mxGeometry x="-0.9747" relative="1" as="geometry">
+            <mxPoint x="69" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tr7-l1" value="router.push(&#39;/about-me&#39;)" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11.5;fontColor=#16152B;labelBackgroundColor=#FFFFFF;" parent="tr7" vertex="1" connectable="0">
+          <mxGeometry x="0.9747" relative="1" as="geometry">
+            <mxPoint x="-99" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tr8" value="" style="html=1;endArrow=block;endFill=1;endSize=7;strokeColor=#1A1A1A;strokeWidth=1.4;rounded=0;jumpStyle=arc;jumpSize=10;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="760" y="940" as="sourcePoint" />
+            <mxPoint x="540" y="2160" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="530" y="940" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tr8-l0" value="Close App" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11.5;fontColor=#16152B;labelBackgroundColor=#FFFFFF;" parent="tr8" vertex="1" connectable="0">
+          <mxGeometry x="-0.9205" relative="1" as="geometry">
+            <mxPoint y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tr8-l1" value="Close App" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11.5;fontColor=#16152B;labelBackgroundColor=#FFFFFF;" parent="tr8" vertex="1" connectable="0">
+          <mxGeometry x="0.9205" relative="1" as="geometry">
+            <mxPoint y="-43" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tr9" value="" style="html=1;endArrow=block;endFill=1;endSize=7;strokeColor=#C62828;strokeWidth=1.4;rounded=0;jumpStyle=arc;jumpSize=10;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1180" y="890" as="sourcePoint" />
+            <mxPoint x="1180" y="950" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1220" y="890" />
+              <mxPoint x="1220" y="950" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tr9-l0" value="status &#39;invalid&#39;:&lt;br&gt;setError()" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11.5;fontColor=#16152B;labelBackgroundColor=#FFFFFF;" parent="tr9" vertex="1" connectable="0">
+          <mxGeometry x="-0.4" relative="1" as="geometry">
+            <mxPoint x="50" y="28" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tr10" value="" style="html=1;endArrow=block;endFill=1;endSize=7;strokeColor=#1A1A1A;strokeWidth=1.4;rounded=0;jumpStyle=arc;jumpSize=10;entryX=0.872;entryY=-0.004;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" edge="1" target="st-S">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1400" y="1150" as="sourcePoint" />
+            <mxPoint x="1180" y="980" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1400" y="1050" />
+              <mxPoint x="1400" y="700" />
+              <mxPoint x="1126" y="700" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tr10-l0" value="biometricSignIn() →&lt;br&gt;handleResult(data)" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11.5;fontColor=#16152B;labelBackgroundColor=#FFFFFF;" parent="tr10" vertex="1" connectable="0">
+          <mxGeometry x="-0.8929" relative="1" as="geometry">
+            <mxPoint x="10" y="-115" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZZMfQelFgs1HpgVU7A5f-14" value="&lt;span style=&quot;color: rgb(22, 21, 43); font-size: 12px;&quot;&gt;biometricSignIn() →&lt;/span&gt;&lt;br style=&quot;color: rgb(22, 21, 43); font-size: 12px;&quot;&gt;&lt;span style=&quot;color: rgb(22, 21, 43); font-size: 12px;&quot;&gt;handleResult(data)&lt;/span&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="tr10">
+          <mxGeometry x="0.7694" y="-1" relative="1" as="geometry">
+            <mxPoint x="15" y="20" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tr11" value="" style="html=1;endArrow=block;endFill=1;endSize=7;strokeColor=#C62828;strokeWidth=1.4;rounded=0;jumpStyle=arc;jumpSize=10;exitX=0.298;exitY=0.001;exitDx=0;exitDy=0;exitPerimeter=0;" parent="1" edge="1" source="st-F">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1250" y="1340" as="sourcePoint" />
+            <mxPoint x="1180" y="1040" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1375" y="1040" />
+              <mxPoint x="1210" y="1040" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tr11-l0" value="status &#39;invalid&#39; or cancelled:&lt;br&gt;setError()" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11.5;fontColor=#16152B;labelBackgroundColor=#FFFFFF;" parent="tr11" vertex="1" connectable="0">
+          <mxGeometry x="-0.9189" relative="1" as="geometry">
+            <mxPoint x="-95" y="-96" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tr12" value="" style="html=1;endArrow=block;endFill=1;endSize=7;strokeColor=#1A1A1A;strokeWidth=1.4;rounded=0;jumpStyle=arc;jumpSize=10;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1800" y="1090" as="sourcePoint" />
+            <mxPoint x="1160" y="1170" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1800" y="1540" />
+              <mxPoint x="1160" y="1540" />
+              <mxPoint x="1160" y="1440" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tr12-l0" value="router.replace(&#39;/&lt;br&gt;team-member-dashboard&#39;)" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11.5;fontColor=#16152B;labelBackgroundColor=#FFFFFF;" parent="tr12" vertex="1" connectable="0">
+          <mxGeometry x="-0.9816" relative="1" as="geometry">
+            <mxPoint y="17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tr12-l1" value="router.&lt;div&gt;replace(&#39;/&lt;br&gt;team-member-&lt;/div&gt;&lt;div&gt;dashboard&#39;)&lt;/div&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11.5;fontColor=#16152B;labelBackgroundColor=#FFFFFF;" parent="tr12" vertex="1" connectable="0">
+          <mxGeometry x="0.9357" relative="1" as="geometry">
+            <mxPoint y="3" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tr13" value="" style="html=1;endArrow=block;endFill=1;endSize=7;strokeColor=#1A1A1A;strokeWidth=1.4;rounded=0;jumpStyle=arc;jumpSize=10;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="2160" y="1480" as="sourcePoint" />
+            <mxPoint x="1090" y="1170" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="2160" y="1630" />
+              <mxPoint x="1090" y="1630" />
+              <mxPoint x="1090" y="1570" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tr13-l0" value="confirmPasswordReset():&lt;br&gt;router.replace(&#39;/sign-in&#39;)" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11.5;fontColor=#16152B;labelBackgroundColor=#FFFFFF;" parent="tr13" vertex="1" connectable="0">
+          <mxGeometry x="-0.9819" relative="1" as="geometry">
+            <mxPoint y="24" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tr13-l1" value="confirmPassword&lt;div&gt;Reset():&lt;br&gt;router.replace&lt;/div&gt;&lt;div&gt;(&#39;/sign-in&#39;)&lt;/div&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11.5;fontColor=#16152B;labelBackgroundColor=#FFFFFF;" parent="tr13" vertex="1" connectable="0">
+          <mxGeometry x="0.9819" relative="1" as="geometry">
+            <mxPoint x="10" y="95" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tr14" value="" style="html=1;endArrow=block;endFill=1;endSize=7;strokeColor=#1A1A1A;strokeWidth=1.4;rounded=0;jumpStyle=arc;jumpSize=10;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="2280" y="1480" as="sourcePoint" />
+            <mxPoint x="1030" y="1170" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="2280" y="1680" />
+              <mxPoint x="2260" y="1680" />
+              <mxPoint x="1030" y="1680" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tr14-l0" value="Back:&lt;br&gt;router.replace(&#39;/sign-in&#39;)" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11.5;fontColor=#16152B;labelBackgroundColor=#FFFFFF;" parent="tr14" vertex="1" connectable="0">
+          <mxGeometry x="-0.8439" relative="1" as="geometry">
+            <mxPoint x="10" y="-123" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tr14-l1" value="Back:&lt;br&gt;router.replace&lt;div&gt;(&#39;/sign-in&#39;)&lt;/div&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11.5;fontColor=#16152B;labelBackgroundColor=#FFFFFF;" parent="tr14" vertex="1" connectable="0">
+          <mxGeometry x="0.9838" relative="1" as="geometry">
+            <mxPoint y="24" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tr15" value="" style="html=1;endArrow=block;endFill=1;endSize=7;strokeColor=#1A1A1A;strokeWidth=1.4;rounded=0;jumpStyle=arc;jumpSize=10;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="980" y="1170" as="sourcePoint" />
+            <mxPoint x="2375" y="1480" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="980" y="1750" />
+              <mxPoint x="2375" y="1750" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tr15-l0" value="Forgot&amp;nbsp;&lt;div&gt;Password?&lt;br&gt;router.&lt;/div&gt;&lt;div&gt;replace&lt;/div&gt;&lt;div&gt;(&#39;/reset-password&#39;)&lt;/div&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11.5;fontColor=#16152B;labelBackgroundColor=#FFFFFF;" parent="tr15" vertex="1" connectable="0">
+          <mxGeometry x="-0.9854" relative="1" as="geometry">
+            <mxPoint x="-10" y="104" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tr15-l1" value="Forgot Password?&lt;br&gt;router.replace(&#39;/reset-password&#39;)" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11.5;fontColor=#16152B;labelBackgroundColor=#FFFFFF;" parent="tr15" vertex="1" connectable="0">
+          <mxGeometry x="0.8589" relative="1" as="geometry">
+            <mxPoint x="25" y="-88" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tr16" value="" style="html=1;endArrow=block;endFill=1;endSize=7;strokeColor=#1A1A1A;strokeWidth=1.4;rounded=0;jumpStyle=arc;jumpSize=10;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="910" y="1170" as="sourcePoint" />
+            <mxPoint x="2700" y="1040" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="910" y="1820" />
+              <mxPoint x="1080" y="1820" />
+              <mxPoint x="2690" y="1830" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tr16-l0" value="status &#39;ok&#39;:&lt;div&gt;saveRememberMe&lt;/div&gt;&lt;div&gt;(rememberMe, email)&lt;/div&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11.5;fontColor=#16152B;labelBackgroundColor=#FFFFFF;" parent="tr16" vertex="1" connectable="0">
+          <mxGeometry x="-0.9882" relative="1" as="geometry">
+            <mxPoint y="11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tr16-l1" value="status &#39;ok&#39;:&lt;br&gt;saveRememberMe(rememberMe, email)" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11.5;fontColor=#16152B;labelBackgroundColor=#FFFFFF;" parent="tr16" vertex="1" connectable="0">
+          <mxGeometry x="0.9882" relative="1" as="geometry">
+            <mxPoint x="-70" y="21" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tr17" value="" style="html=1;endArrow=block;endFill=1;endSize=7;strokeColor=#1A1A1A;strokeWidth=1.4;rounded=0;jumpStyle=arc;jumpSize=10;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="2830" y="1040" as="sourcePoint" />
+            <mxPoint x="820" y="1170" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="2830" y="1920" />
+              <mxPoint x="810" y="1900" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tr17-l0" value="getRememberedPassword(saved) →&lt;br&gt;setPassword()" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11.5;fontColor=#16152B;labelBackgroundColor=#FFFFFF;" parent="tr17" vertex="1" connectable="0">
+          <mxGeometry x="-0.641" relative="1" as="geometry">
+            <mxPoint x="-49" y="-933" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tr17-l1" value="getRememberedPassword(saved) →&lt;br&gt;setPassword()" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11.5;fontColor=#16152B;labelBackgroundColor=#FFFFFF;" parent="tr17" vertex="1" connectable="0">
+          <mxGeometry x="0.989" relative="1" as="geometry">
+            <mxPoint x="-18" y="160" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tr18" value="" style="html=1;endArrow=block;endFill=1;endSize=7;strokeColor=#1A1A1A;strokeWidth=1.4;rounded=0;jumpStyle=arc;jumpSize=10;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="2910" y="1040" as="sourcePoint" />
+            <mxPoint x="760" y="1140" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="2910" y="2020" />
+              <mxPoint x="670" y="2000" />
+              <mxPoint x="670" y="1140" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tr18-l0" value="setAwaitingRole(true) →&lt;br&gt;router.replace(dashboardPath(role))" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11.5;fontColor=#16152B;labelBackgroundColor=#FFFFFF;" parent="tr18" vertex="1" connectable="0">
+          <mxGeometry x="-0.9898" relative="1" as="geometry">
+            <mxPoint x="123" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tr18-l1" value="setAwaitingRole(true) →&lt;br&gt;router.replace(dashboardPath(role))" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11.5;fontColor=#16152B;labelBackgroundColor=#FFFFFF;" parent="tr18" vertex="1" connectable="0">
+          <mxGeometry x="0.9898" relative="1" as="geometry">
+            <mxPoint x="-70" y="50" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tr20" value="" style="html=1;endArrow=block;endFill=1;endSize=7;strokeColor=#1A1A1A;strokeWidth=1.4;rounded=0;jumpStyle=arc;jumpSize=10;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="2130" y="1290" as="sourcePoint" />
+            <mxPoint x="2130" y="1350" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="2090" y="1290" />
+              <mxPoint x="2090" y="1350" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tr20-l0" value="sendPasswordResetEmail():&lt;br&gt;setSent(true)" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11.5;fontColor=#16152B;labelBackgroundColor=#FFFFFF;" parent="tr20" vertex="1" connectable="0">
+          <mxGeometry x="-0.4" relative="1" as="geometry">
+            <mxPoint x="-80" y="23" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tr22" value="" style="html=1;endArrow=block;endFill=1;endSize=7;strokeColor=#1A1A1A;strokeWidth=1.4;rounded=0;jumpStyle=arc;jumpSize=10;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="2450" y="2090" as="sourcePoint" />
+            <mxPoint x="2650" y="2090" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="2450" y="2160" />
+              <mxPoint x="2650" y="2160" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tr22-l0" value="Back: router.replace(&#39;/&#39;)" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11.5;fontColor=#16152B;labelBackgroundColor=#FFFFFF;" parent="tr22" vertex="1" connectable="0">
+          <mxGeometry x="-0.4" relative="1" as="geometry">
+            <mxPoint x="78" y="20" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZZMfQelFgs1HpgVU7A5f-16" value="" style="html=1;endArrow=block;endFill=1;endSize=7;strokeColor=#C62828;strokeWidth=1.4;rounded=0;jumpStyle=arc;jumpSize=10;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="2120" y="830" as="sourcePoint" />
+            <mxPoint x="2120" y="890" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="2160" y="830" />
+              <mxPoint x="2160" y="890" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZZMfQelFgs1HpgVU7A5f-17" value="handleSubmit() fails:&lt;br&gt;setError()" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11.5;fontColor=#16152B;labelBackgroundColor=#FFFFFF;" vertex="1" connectable="0" parent="ZZMfQelFgs1HpgVU7A5f-16">
+          <mxGeometry x="-0.4" relative="1" as="geometry">
+            <mxPoint x="60" y="28" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZZMfQelFgs1HpgVU7A5f-18" value="" style="html=1;endArrow=block;endFill=1;endSize=7;strokeColor=#C62828;strokeWidth=1.4;rounded=0;jumpStyle=arc;jumpSize=10;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="2550" y="1230" as="sourcePoint" />
+            <mxPoint x="2550" y="1290" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="2590" y="1230" />
+              <mxPoint x="2590" y="1290" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ZZMfQelFgs1HpgVU7A5f-19" value="confirmPasswordReset()&lt;div&gt;&amp;nbsp;fails:setError()&lt;/div&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=11.5;fontColor=#16152B;labelBackgroundColor=#FFFFFF;" vertex="1" connectable="0" parent="ZZMfQelFgs1HpgVU7A5f-18">
+          <mxGeometry x="-0.4" relative="1" as="geometry">
+            <mxPoint x="30" y="83" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

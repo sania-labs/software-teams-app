@@ -1,0 +1,161 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/26.2.15 Chrome/134.0.6998.205 Electron/35.2.1 Safari/537.36" version="26.2.15">
+  <diagram id="signup" name="Sign Up Sequence">
+    <mxGraphModel dx="1348" dy="796" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1480" pageHeight="1186" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="signup1" value="Sign Up Sequence Diagram" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#E3F6EA;strokeColor=#1E8E4E;strokeWidth=2;fontSize=24;fontStyle=1;fontColor=#1E8E4E;align=left;spacingLeft=20;" parent="1" vertex="1">
+          <mxGeometry x="80" y="120" width="360" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="signup2" value="&lt;b&gt;User&lt;/b&gt;" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;size=50;fillColor=#F8CECC;strokeColor=#B85450;strokeWidth=2;fontSize=15;fontColor=#16152B;" parent="1" vertex="1">
+          <mxGeometry x="90" y="230" width="180" height="1036" as="geometry" />
+        </mxCell>
+        <mxCell id="signup3" value="" style="rounded=0;html=1;fillColor=#F8CECC;strokeColor=#B85450;strokeWidth=1.5;" parent="1" vertex="1">
+          <mxGeometry x="173" y="320" width="14" height="722" as="geometry" />
+        </mxCell>
+        <mxCell id="signup4" value="&lt;b&gt;:GUI&lt;/b&gt;" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;size=50;fillColor=#D5E8D4;strokeColor=#82B366;strokeWidth=2;fontSize=15;fontColor=#16152B;" parent="1" vertex="1">
+          <mxGeometry x="390" y="230" width="180" height="1036" as="geometry" />
+        </mxCell>
+        <mxCell id="signup5" value="" style="rounded=0;html=1;fillColor=#D5E8D4;strokeColor=#82B366;strokeWidth=1.5;" parent="1" vertex="1">
+          <mxGeometry x="473" y="310" width="14" height="732" as="geometry" />
+        </mxCell>
+        <mxCell id="signup6" value="&lt;b&gt;:Application&lt;/b&gt;" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;size=50;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=2;fontSize=15;fontColor=#16152B;" parent="1" vertex="1">
+          <mxGeometry x="690" y="230" width="180" height="1036" as="geometry" />
+        </mxCell>
+        <mxCell id="signup7" value="" style="rounded=0;html=1;fillColor=#DAE8FC;strokeColor=#6C8EBF;strokeWidth=1.5;" parent="1" vertex="1">
+          <mxGeometry x="773" y="320" width="14" height="670" as="geometry" />
+        </mxCell>
+        <mxCell id="signup8" value="&lt;b&gt;:Database (Firebase)&lt;/b&gt;" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;collapsible=0;recursiveResize=0;outlineConnect=0;size=50;fillColor=#FFE6CC;strokeColor=#D79B00;strokeWidth=2;fontSize=15;fontColor=#16152B;" parent="1" vertex="1">
+          <mxGeometry x="990" y="230" width="180" height="1036" as="geometry" />
+        </mxCell>
+        <mxCell id="signup9" value="" style="rounded=0;html=1;fillColor=#FFE6CC;strokeColor=#D79B00;strokeWidth=1.5;" parent="1" vertex="1">
+          <mxGeometry x="1073" y="608" width="14" height="158" as="geometry" />
+        </mxCell>
+        <mxCell id="signup10" value="" style="rounded=0;html=1;fillColor=none;strokeColor=#5E5D78;strokeWidth=1.5;" parent="1" vertex="1">
+          <mxGeometry x="100" y="804" width="940" height="128" as="geometry" />
+        </mxCell>
+        <mxCell id="signup11" value="SUCCESS" style="rounded=0;html=1;fillColor=#97D077;strokeColor=#5E5D78;fontSize=13;fontStyle=1;fontColor=#16152B;" parent="1" vertex="1">
+          <mxGeometry x="100" y="804" width="90" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="signup12" value="" style="rounded=0;html=1;fillColor=none;strokeColor=#5E5D78;strokeWidth=1.5;" parent="1" vertex="1">
+          <mxGeometry x="100" y="942" width="940" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="signup13" value="ERROR" style="rounded=0;html=1;fillColor=#EA6B66;strokeColor=#5E5D78;fontSize=13;fontStyle=1;fontColor=#16152B;" parent="1" vertex="1">
+          <mxGeometry x="100" y="942" width="90" height="24" as="geometry" />
+        </mxCell>
+        <mxCell id="signup14" value="&lt;b&gt;Tap&quot;Sign Up&quot;&lt;/b&gt;" style="html=1;endArrow=block;endFill=1;endSize=8;strokeColor=#16152B;strokeWidth=1.5;fontSize=13;fontColor=#16152B;labelBackgroundColor=none;verticalAlign=bottom;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="187" y="360" as="sourcePoint" />
+            <mxPoint x="473" y="360" as="targetPoint" />
+            <mxPoint y="-2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="signup15" value="&lt;b&gt;router.push(&#39;/sign-up&#39;)&lt;/b&gt;" style="html=1;endArrow=block;endFill=1;endSize=8;strokeColor=#16152B;strokeWidth=1.5;fontSize=13;fontColor=#16152B;labelBackgroundColor=none;verticalAlign=bottom;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="487" y="390" as="sourcePoint" />
+            <mxPoint x="773" y="390" as="targetPoint" />
+            <mxPoint y="-4" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="signup17" value="&lt;b&gt;Enter Info&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#5E5D78&quot;&gt;(Email, Password, Confirm Password)&lt;/font&gt;" style="html=1;endArrow=block;endFill=1;endSize=8;strokeColor=#16152B;strokeWidth=1.5;fontSize=13;fontColor=#16152B;labelBackgroundColor=none;verticalAlign=bottom;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="187" y="480" as="sourcePoint" />
+            <mxPoint x="473" y="480" as="targetPoint" />
+            <mxPoint y="-2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="signup18" value="&lt;b&gt;Tap &quot;Submit&quot;&lt;/b&gt;" style="html=1;endArrow=block;endFill=1;endSize=8;strokeColor=#16152B;strokeWidth=1.5;fontSize=13;fontColor=#16152B;labelBackgroundColor=none;verticalAlign=bottom;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="187" y="540" as="sourcePoint" />
+            <mxPoint x="473" y="540" as="targetPoint" />
+            <mxPoint y="-4" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="signup19" value="&lt;b&gt;createUserWithEmailAndPassword&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#5E5D78&quot;&gt;(Email, Password)&lt;/font&gt;" style="html=1;endArrow=block;endFill=1;endSize=8;strokeColor=#16152B;strokeWidth=1.5;fontSize=13;fontColor=#16152B;labelBackgroundColor=none;verticalAlign=bottom;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="487" y="592" as="sourcePoint" />
+            <mxPoint x="773" y="592" as="targetPoint" />
+            <mxPoint y="-2" as="offset" />
+            <Array as="points">
+              <mxPoint x="627" y="592" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="signup22" value="&lt;b&gt;createUserWithEmailAndPassword&lt;/b&gt;&lt;br&gt;&lt;font color=&quot;#5E5D78&quot;&gt;(Email, Password)&lt;/font&gt;" style="html=1;endArrow=block;endFill=1;endSize=8;strokeColor=#16152B;strokeWidth=1.5;fontSize=13;fontColor=#16152B;labelBackgroundColor=none;verticalAlign=bottom;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="787" y="640" as="sourcePoint" />
+            <mxPoint x="1073" y="640" as="targetPoint" />
+            <mxPoint y="-2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="signup23" value="" style="html=1;endArrow=block;endFill=1;endSize=8;strokeColor=#16152B;strokeWidth=1.5;rounded=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1087" y="672" as="sourcePoint" />
+            <mxPoint x="1087" y="702" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1127" y="672" />
+              <mxPoint x="1127" y="702" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="signup24" value="&lt;b&gt;Create user, role = Team Member&lt;/b&gt;" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=13;fontColor=#16152B;" parent="1" vertex="1">
+          <mxGeometry x="1137" y="662" width="210" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="signup26" value="&lt;b&gt;router.replace(&#39;/team-member-dashboard&#39;)&lt;/b&gt;" style="html=1;endArrow=block;endFill=1;endSize=8;strokeColor=#16152B;strokeWidth=1.5;fontSize=13;fontColor=#16152B;labelBackgroundColor=none;verticalAlign=bottom;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="773" y="838" as="sourcePoint" />
+            <mxPoint x="487" y="838" as="targetPoint" />
+            <mxPoint y="-4" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="signup27" value="&lt;b&gt;Team Member Dashboard&lt;/b&gt;" style="html=1;endArrow=classicThin;endFill=1;endSize=8;strokeColor=#16152B;strokeWidth=1.5;fontSize=13;fontColor=#16152B;labelBackgroundColor=none;verticalAlign=bottom;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="473" y="890" as="sourcePoint" />
+            <mxPoint x="187" y="890" as="targetPoint" />
+            <mxPoint y="-4" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="signup28" value="&lt;b&gt;setError(W.errors…)&lt;/b&gt;" style="html=1;endArrow=block;endFill=1;endSize=8;strokeColor=#16152B;strokeWidth=1.5;fontSize=13;fontColor=#16152B;labelBackgroundColor=none;verticalAlign=bottom;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="773" y="976" as="sourcePoint" />
+            <mxPoint x="487" y="976" as="targetPoint" />
+            <mxPoint y="-4" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="d0KgRKVt-0oP8orgoAtF-1" value="&lt;b&gt;Sign Up screen&lt;/b&gt;" style="html=1;endArrow=block;endFill=1;endSize=8;strokeColor=#16152B;strokeWidth=1.5;fontSize=13;fontColor=#16152B;labelBackgroundColor=none;verticalAlign=bottom;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="773" y="440" as="sourcePoint" />
+            <mxPoint x="487" y="440" as="targetPoint" />
+            <mxPoint y="-4" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9f2h1s0eoACJ46t5V-H_-1" value="&lt;b&gt;returnResult()&lt;/b&gt;" style="html=1;endArrow=block;endFill=1;endSize=8;strokeColor=#16152B;strokeWidth=1.5;fontSize=13;fontColor=#16152B;labelBackgroundColor=none;verticalAlign=bottom;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1073" y="740" as="sourcePoint" />
+            <mxPoint x="787" y="740" as="targetPoint" />
+            <mxPoint y="-4" as="offset" />
+            <Array as="points">
+              <mxPoint x="920" y="740" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9f2h1s0eoACJ46t5V-H_-2" value="&lt;b&gt;Sign Up screen with the error&lt;/b&gt;" style="html=1;endArrow=block;endFill=1;endSize=8;strokeColor=#16152B;strokeWidth=1.5;fontSize=13;fontColor=#16152B;labelBackgroundColor=none;verticalAlign=bottom;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="473" y="1015.33" as="sourcePoint" />
+            <mxPoint x="187" y="1015.33" as="targetPoint" />
+            <mxPoint y="-4" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="su-errors" value="&lt;b&gt;Error shown:&lt;/b&gt;&lt;br&gt;Email already exists&lt;br&gt;Enter a valid email&lt;br&gt;Password must be at least 6 characters&lt;br&gt;Passwords do not match&lt;br&gt;Fill in every field" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=12;fontColor=#16152B;" parent="1" vertex="1">
+          <mxGeometry x="203" y="1010" width="270" height="86" as="geometry" />
+        </mxCell>
+        <mxCell id="enc-l1" value="(HTTPS, encrypted)" style="text;html=1;align=center;verticalAlign=top;fontStyle=2;fontSize=11;fontColor=#1E7B45;whiteSpace=wrap;" parent="1" vertex="1">
+          <mxGeometry x="830" y="644" width="200" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="enc-n1" value="&lt;b&gt;Security of Email &amp;amp; Password&lt;/b&gt;&lt;br&gt;&lt;ul&gt;&lt;li&gt;createUserWithEmailAndPassword() is sent over HTTPS, so the Email and Password are encrypted in transit.&lt;/li&gt;&lt;li&gt;Firebase hashes the Password before storing it; it is never stored as plain text.&lt;/li&gt;&lt;li&gt;setDoc() saves only the Email and role in users/{uid}, never the Password.&lt;/li&gt;&lt;/ul&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=left;spacingLeft=12;fillColor=#F2F2F7;strokeColor=#DAD9E8;fontSize=13;fontColor=#16152B;" parent="1" vertex="1">
+          <mxGeometry x="1160" y="310" width="290" height="230" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
