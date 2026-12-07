@@ -4,8 +4,8 @@
 
 Software Teams is a lightweight task management app for small software development teams. It runs on Android, iOS and the web from one React Native + Expo codebase, with Firebase for accounts, data and server logic. Sprint 1 delivers secure account access for three roles.
 
-- 🎥 **Video walkthrough:** [YouTube link]
-- 🔗 **LinkedIn post:** [LinkedIn post link]
+- 🎥 **Video walkthrough:** https://youtu.be/e1N9uOw_5Hc
+- 🔗 **LinkedIn post:** https://lnkd.in/p/gTbe3Rv2 
 
 Built by **Sania Sadaf** · JediWarriors LLC
 Client and Scrum Master: Dr. Victor Govindaswamy · Project Manager: Mishree Patel
